@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "login": "Monther-bug",
+  "type": "hunter",
+  "hero": "leader",
+  "palette": "page",
+  "colors": {},
+  "lang": "en",
+  "motion": "full",
+  "name": "Monther Ibrahim",
+  "tagline": "Specialist · Mobile apps · Benghazi",
+  "emblem": "9",
+  "skills": [
+    {
+      "name": "Dart · Flutter",
+      "share": 25.4
+    },
+    {
+      "name": "Python",
+      "share": 17.8
+    },
+    {
+      "name": "TypeScript",
+      "share": 14.4
+    },
+    {
+      "name": "HTML",
+      "share": 14.1
+    },
+    {
+      "name": "PHP · Laravel",
+      "share": 8.5
+    },
+    {
+      "name": "JavaScript",
+      "share": 6.3
+    }
+  ],
+  "look": {},
+  "panels": [
+    {
+      "kind": "cover",
+      "burst": "Encounter"
+    },
+    {
+      "kind": "story",
+      "lines": [
+        "Like Chrollo, I collect abilities. Learn one, ship it, and it stays in my book.",
+        "",
+        ""
+      ]
+    },
+    {
+      "kind": "powers",
+      "title": "Nen"
+    },
+    {
+      "kind": "gear",
+      "title": "Skill Hunter",
+      "note": "Chrollo's book holds what he stole. Mine holds what I learned.",
+      "tools": [
+        "flutter",
+        "dart",
+        "swift",
+        "kotlin",
+        "laravel",
+        "firebase",
+        "typescript",
+        "python",
+        "figma",
+        "git",
+        "androidstudio",
+        "xcode"
+      ]
+    },
+    {
+      "kind": "year"
+    },
+    {
+      "kind": "score",
+      "scores": [
+        "total",
+        "active",
+        "longest"
+      ]
+    },
+    {
+      "kind": "projects",
+      "projects": [
+        {
+          "name": "Chrollo Lucilfer",
+          "text": "Skill Hunter. He takes another person's ability and keeps it in his book for as long as its owner lives.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.0 · Specialist",
+          "icon": ""
+        },
+        {
+          "name": "Nobunaga Hazama",
+          "text": "A swordsman. Anything that steps inside the reach of his blade is cut before it can move.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.1 · Enhancer",
+          "icon": ""
+        },
+        {
+          "name": "Feitan Portor",
+          "text": "Pain Packer. Every wound he takes is paid back as a burning sun over the battlefield.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.2 · Transmuter",
+          "icon": ""
+        },
+        {
+          "name": "Machi Komacine",
+          "text": "Nen Stitches. Threads of aura that sew a cut arm back on, or follow a target across a city.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.3 · Transmuter",
+          "icon": ""
+        },
+        {
+          "name": "Kalluto Zoldyck",
+          "text": "Paper. One sweep of a fan turns it to confetti, and every scrap cuts where it lands. He took the seat Hisoka left.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.4 · Manipulator",
+          "icon": ""
+        },
+        {
+          "name": "Phinks Magcub",
+          "text": "Ripper Cyclotron. Each turn of his arm winds more power into the next punch.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.5 · Enhancer",
+          "icon": ""
+        },
+        {
+          "name": "Franklin Bordeau",
+          "text": "Double Machine Gun. Ten fingers, ten barrels, and a storm of aura bullets.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.7 · Emitter",
+          "icon": ""
+        },
+        {
+          "name": "Shizuku Murasaki",
+          "text": "Blinky. A vacuum cleaner with teeth that swallows anything that is not alive.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.8 · Conjurer",
+          "icon": ""
+        },
+        {
+          "name": "Bonolenov Ndongo",
+          "text": "Battle Cantabile. The holes in his body sing when he moves, and the song becomes the attack.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.10 · Conjurer",
+          "icon": ""
+        },
+        {
+          "name": "Illumi Zoldyck",
+          "text": "Needles. One in the right place and a person is his to steer. The newest Spider on the ship.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "No.11 · Manipulator",
+          "icon": ""
+        },
+        {
+          "name": "Hisoka Morow",
+          "text": "Bungee Gum: aura of rubber and gum. He swore to hunt every Spider. Now the Spider hunts him.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "Former No.4 · Transmuter",
+          "icon": ""
+        },
+        {
+          "name": "The fallen",
+          "text": "Uvogin, Pakunoda, Shalnark, Kortopi. The Spider lost four legs and keeps moving.",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100015",
+          "tag": "Seats 6 · 9 · 11 · 12",
+          "icon": ""
+        }
+      ]
+    },
+    {
+      "kind": "links",
+      "links": [
+        {
+          "icon": "web",
+          "label": "monther.ly",
+          "url": "https://monther.ly"
+        },
+        {
+          "icon": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/monther-elmheshe-755783337/"
+        },
+        {
+          "icon": "instagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/monther.ibrahim9/"
+        },
+        {
+          "icon": "gmail",
+          "label": "Email",
+          "url": "monther.elmhshe.9@gmail.com"
+        }
+      ]
+    },
+    {
+      "kind": "outro"
+    }
+  ]
+}
